@@ -22,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            git zip unzip openjdk-17-jdk python3-pip python3-setuptools python3-wheel \
+            git zip unzip openjdk-17-jdk python3-m venv .venv && .venv/bin/pip install buildozer "cython<3.0" virtualenv setuptools wheel \
             autoconf automake libtool pkg-config zlib1g-dev \
             libncurses-dev cmake libffi-dev libssl-dev
           python3 -m pip install --break-system-packages --upgrade \
